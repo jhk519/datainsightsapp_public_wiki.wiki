@@ -2,10 +2,8 @@
 
 **Development Information Links**
 
-[Latest and In-Development Version](In-Development-and-Latest-Stable-Release)
+[Latest and In-Development Version](https://github.com/jhk519/datainsightsapp_public_wiki/wiki/In-Development-and-Latest-Stable-Release)
 
-[Past Versions](https://github.com/jhk519/datainsightsapp/wiki/Past-Updates)
+[Past Versions](https://github.com/jhk519/datainsightsapp_public_wiki/wiki/Past-Updates)
 
 [Future Plans](https://github.com/jhk519/datainsightsapp/wiki/Future-Plans)
-
-[ARCHIVE - Changelog < 0.2.9.6](https://github.com/jhk519/datainsightsapp/wiki/Changelog)
